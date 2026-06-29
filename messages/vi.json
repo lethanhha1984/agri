@@ -1,0 +1,167 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "products": "Sản phẩm",
+    "quote": "Yêu cầu báo giá",
+    "contact": "Liên hệ",
+    "cart": "Giỏ hàng"
+  },
+  "hero": {
+    "badge": "Nông sản sạch • Chứng nhận VietGAP & Organic",
+    "title": "Nông sản sạch từ nông trại đến bàn ăn",
+    "subtitle": "HA THANH AGRI cung cấp gạo, trái cây, rau củ và nông sản khô đạt chuẩn hữu cơ, canh tác minh bạch, truy xuất nguồn gốc rõ ràng.",
+    "ctaPrimary": "Xem sản phẩm",
+    "ctaSecondary": "Yêu cầu báo giá"
+  },
+  "homeBenefits": {
+    "title": "Vì sao chọn HA THANH AGRI",
+    "items": [
+      {
+        "title": "Canh tác hữu cơ",
+        "desc": "Không thuốc trừ sâu hóa học, đất đai được cải tạo bền vững."
+      },
+      {
+        "title": "Truy xuất nguồn gốc",
+        "desc": "Mỗi lô hàng đều có mã truy xuất, minh bạch từ nông trại đến tay khách hàng."
+      },
+      {
+        "title": "Chứng nhận quốc tế",
+        "desc": "Đạt chuẩn VietGAP, GlobalG.A.P, đảm bảo chất lượng xuất khẩu."
+      }
+    ]
+  },
+  "homeFeatured": {
+    "title": "Sản phẩm nổi bật",
+    "viewAll": "Xem tất cả sản phẩm"
+  },
+  "homeStats": {
+    "farmsTitle": "Nông trại liên kết",
+    "yearsTitle": "Năm kinh nghiệm",
+    "customersTitle": "Khách hàng tin dùng",
+    "exportTitle": "Thị trường xuất khẩu"
+  },
+  "homeCta": {
+    "title": "Bạn cần báo giá số lượng lớn?",
+    "subtitle": "Gửi yêu cầu để nhận báo giá cho đơn hàng sỉ, xuất khẩu hoặc hợp tác phân phối.",
+    "button": "Gửi yêu cầu báo giá"
+  },
+  "about": {
+    "title": "Về HA THANH AGRI",
+    "intro": "HA THANH AGRI là doanh nghiệp nông sản sạch, kết nối hơn 30 nông trại tại Việt Nam theo mô hình canh tác hữu cơ và bền vững.",
+    "missionTitle": "Sứ mệnh",
+    "mission": "Mang đến nguồn nông sản an toàn, minh bạch và bền vững cho người tiêu dùng trong nước và quốc tế, đồng thời nâng cao thu nhập cho nông dân Việt Nam.",
+    "valuesTitle": "Giá trị cốt lõi",
+    "values": [
+      { "title": "Minh bạch", "desc": "Công khai quy trình canh tác và nguồn gốc sản phẩm." },
+      { "title": "Bền vững", "desc": "Canh tác thân thiện môi trường, bảo vệ đất và nguồn nước." },
+      { "title": "Chất lượng", "desc": "Kiểm soát chất lượng nghiêm ngặt từ thu hoạch đến đóng gói." }
+    ],
+    "timelineTitle": "Hành trình phát triển"
+  },
+  "products": {
+    "title": "Sản phẩm",
+    "subtitle": "Danh mục nông sản sạch đạt chuẩn chất lượng cao",
+    "filterAll": "Tất cả",
+    "filterRice": "Gạo",
+    "filterFruit": "Trái cây",
+    "filterVegetable": "Rau củ",
+    "filterDried": "Nông sản khô",
+    "viewDetail": "Xem chi tiết",
+    "addToCart": "Thêm vào giỏ",
+    "perUnit": "/ {unit}"
+  },
+  "productDetail": {
+    "back": "Quay lại sản phẩm",
+    "origin": "Xuất xứ",
+    "certifications": "Chứng nhận",
+    "quantity": "Số lượng",
+    "addToCart": "Thêm vào giỏ hàng",
+    "requestQuote": "Yêu cầu báo giá sỉ",
+    "description": "Mô tả sản phẩm"
+  },
+  "cart": {
+    "title": "Giỏ hàng của bạn",
+    "empty": "Giỏ hàng của bạn đang trống.",
+    "browse": "Tiếp tục mua sắm",
+    "product": "Sản phẩm",
+    "price": "Đơn giá",
+    "quantity": "Số lượng",
+    "total": "Thành tiền",
+    "remove": "Xóa",
+    "subtotal": "Tổng tạm tính",
+    "checkout": "Tiến hành đặt hàng"
+  },
+  "checkout": {
+    "title": "Đặt hàng",
+    "contactTitle": "Thông tin liên hệ",
+    "name": "Họ và tên",
+    "phone": "Số điện thoại",
+    "email": "Email",
+    "address": "Địa chỉ giao hàng",
+    "note": "Ghi chú (tuỳ chọn)",
+    "paymentTitle": "Hình thức thanh toán",
+    "paymentDesc": "Chuyển khoản ngân hàng — đơn hàng sẽ được xác nhận sau khi nhận thanh toán",
+    "bankName": "Ngân hàng",
+    "accountName": "Chủ tài khoản",
+    "accountNumber": "Số tài khoản",
+    "transferContent": "Nội dung chuyển khoản",
+    "orderSummary": "Tóm tắt đơn hàng",
+    "submit": "Xác nhận đặt hàng",
+    "submitting": "Đang xử lý...",
+    "successTitle": "Đặt hàng thành công!",
+    "successDesc": "Chúng tôi đã ghi nhận đơn hàng #{orderId}. Vui lòng chuyển khoản theo thông tin trên và chúng tôi sẽ liên hệ xác nhận trong vòng 24 giờ.",
+    "backHome": "Về trang chủ",
+    "errorRequired": "Vui lòng điền đầy đủ thông tin bắt buộc",
+    "cartEmptyRedirect": "Giỏ hàng trống, vui lòng chọn sản phẩm trước khi đặt hàng."
+  },
+  "quote": {
+    "title": "Yêu cầu báo giá",
+    "subtitle": "Dành cho đơn hàng số lượng lớn, xuất khẩu hoặc hợp tác phân phối. Chúng tôi sẽ phản hồi trong vòng 24 giờ làm việc.",
+    "company": "Tên công ty / Cá nhân",
+    "name": "Người liên hệ",
+    "phone": "Số điện thoại",
+    "email": "Email",
+    "product": "Sản phẩm quan tâm",
+    "quantity": "Số lượng dự kiến",
+    "message": "Yêu cầu chi tiết",
+    "submit": "Gửi yêu cầu",
+    "submitting": "Đang gửi...",
+    "successTitle": "Đã gửi yêu cầu thành công!",
+    "successDesc": "Cảm ơn bạn đã quan tâm. Đội ngũ HA THANH AGRI sẽ liên hệ lại trong vòng 24 giờ.",
+    "errorRequired": "Vui lòng điền đầy đủ thông tin bắt buộc"
+  },
+  "contact": {
+    "title": "Liên hệ với chúng tôi",
+    "subtitle": "Đội ngũ HA THANH AGRI luôn sẵn sàng hỗ trợ bạn",
+    "address": "Địa chỉ",
+    "addressValue": "Số 12, Đường Nông Trại, Quận Bình Thạnh, TP. Hồ Chí Minh",
+    "phone": "Điện thoại",
+    "email": "Email",
+    "hours": "Giờ làm việc",
+    "hoursValue": "Thứ 2 – Thứ 7: 8:00 – 17:30",
+    "formTitle": "Gửi tin nhắn cho chúng tôi",
+    "name": "Họ và tên",
+    "messageLabel": "Nội dung",
+    "submit": "Gửi tin nhắn",
+    "submitting": "Đang gửi...",
+    "successTitle": "Gửi thành công!",
+    "successDesc": "Chúng tôi đã nhận được tin nhắn của bạn và sẽ phản hồi sớm nhất.",
+    "errorRequired": "Vui lòng điền đầy đủ thông tin bắt buộc"
+  },
+  "footer": {
+    "tagline": "Nông sản sạch – Minh bạch – Bền vững",
+    "linksTitle": "Liên kết",
+    "contactTitle": "Liên hệ",
+    "newsletterTitle": "Đăng ký nhận tin",
+    "newsletterDesc": "Nhận thông tin sản phẩm mới và ưu đãi từ HA THANH AGRI",
+    "emailPlaceholder": "Email của bạn",
+    "subscribe": "Đăng ký",
+    "rights": "Đã đăng ký bản quyền."
+  },
+  "common": {
+    "currency": "đ",
+    "loading": "Đang tải...",
+    "required": "*"
+  }
+}

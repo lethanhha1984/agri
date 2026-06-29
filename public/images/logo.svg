@@ -1,0 +1,6 @@
+<svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="24" cy="30" r="20" fill="#15803D"/>
+  <path d="M24 16 C16 22 16 32 24 40 C32 32 32 22 24 16Z" fill="#F0FDF4"/>
+  <text x="54" y="27" font-family="Rubik, sans-serif" font-weight="700" font-size="17" fill="#14532D">HA THANH</text>
+  <text x="54" y="46" font-family="Rubik, sans-serif" font-weight="600" font-size="15" fill="#A16207" letter-spacing="2">AGRI</text>
+</svg>

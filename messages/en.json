@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "quote": "Request Quote",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "hero": {
+    "badge": "Clean Agriculture • VietGAP & Organic Certified",
+    "title": "Clean produce from farm to table",
+    "subtitle": "HA THANH AGRI supplies organic-grade rice, fruit, vegetables and dried produce with transparent farming and full traceability.",
+    "ctaPrimary": "View products",
+    "ctaSecondary": "Request a quote"
+  },
+  "homeBenefits": {
+    "title": "Why choose HA THANH AGRI",
+    "items": [
+      { "title": "Organic farming", "desc": "No chemical pesticides, sustainably restored soil." },
+      { "title": "Full traceability", "desc": "Every batch carries a trace code, transparent from farm to customer." },
+      { "title": "International certifications", "desc": "VietGAP and GlobalG.A.P certified for export-grade quality." }
+    ]
+  },
+  "homeFeatured": {
+    "title": "Featured products",
+    "viewAll": "View all products"
+  },
+  "homeStats": {
+    "farmsTitle": "Partner farms",
+    "yearsTitle": "Years of experience",
+    "customersTitle": "Trusted customers",
+    "exportTitle": "Export markets"
+  },
+  "homeCta": {
+    "title": "Need a bulk quote?",
+    "subtitle": "Send a request to get pricing for wholesale orders, exports, or distribution partnerships.",
+    "button": "Request a quote"
+  },
+  "about": {
+    "title": "About HA THANH AGRI",
+    "intro": "HA THANH AGRI is a clean-agriculture company connecting more than 30 farms across Vietnam under an organic, sustainable farming model.",
+    "missionTitle": "Our mission",
+    "mission": "To deliver safe, transparent and sustainable produce to consumers at home and abroad, while improving the livelihoods of Vietnamese farmers.",
+    "valuesTitle": "Core values",
+    "values": [
+      { "title": "Transparency", "desc": "Open farming process and verifiable product origin." },
+      { "title": "Sustainability", "desc": "Environmentally friendly farming that protects soil and water." },
+      { "title": "Quality", "desc": "Strict quality control from harvest to packaging." }
+    ],
+    "timelineTitle": "Our journey"
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "A catalog of clean, high-quality produce",
+    "filterAll": "All",
+    "filterRice": "Rice",
+    "filterFruit": "Fruit",
+    "filterVegetable": "Vegetables",
+    "filterDried": "Dried produce",
+    "viewDetail": "View details",
+    "addToCart": "Add to cart",
+    "perUnit": "/ {unit}"
+  },
+  "productDetail": {
+    "back": "Back to products",
+    "origin": "Origin",
+    "certifications": "Certifications",
+    "quantity": "Quantity",
+    "addToCart": "Add to cart",
+    "requestQuote": "Request bulk quote",
+    "description": "Product description"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "browse": "Continue shopping",
+    "product": "Product",
+    "price": "Price",
+    "quantity": "Quantity",
+    "total": "Total",
+    "remove": "Remove",
+    "subtotal": "Subtotal",
+    "checkout": "Proceed to checkout"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "contactTitle": "Contact information",
+    "name": "Full name",
+    "phone": "Phone number",
+    "email": "Email",
+    "address": "Delivery address",
+    "note": "Note (optional)",
+    "paymentTitle": "Payment method",
+    "paymentDesc": "Bank transfer — your order will be confirmed once payment is received",
+    "bankName": "Bank",
+    "accountName": "Account holder",
+    "accountNumber": "Account number",
+    "transferContent": "Transfer note",
+    "orderSummary": "Order summary",
+    "submit": "Confirm order",
+    "submitting": "Processing...",
+    "successTitle": "Order placed successfully!",
+    "successDesc": "We've received order #{orderId}. Please transfer using the details above and we'll confirm within 24 hours.",
+    "backHome": "Back to home",
+    "errorRequired": "Please fill in all required fields",
+    "cartEmptyRedirect": "Your cart is empty, please add products before checking out."
+  },
+  "quote": {
+    "title": "Request a quote",
+    "subtitle": "For bulk orders, exports or distribution partnerships. We'll respond within 24 business hours.",
+    "company": "Company / Individual name",
+    "name": "Contact person",
+    "phone": "Phone number",
+    "email": "Email",
+    "product": "Product of interest",
+    "quantity": "Estimated quantity",
+    "message": "Detailed request",
+    "submit": "Send request",
+    "submitting": "Sending...",
+    "successTitle": "Request sent successfully!",
+    "successDesc": "Thank you for your interest. The HA THANH AGRI team will contact you within 24 hours.",
+    "errorRequired": "Please fill in all required fields"
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "The HA THANH AGRI team is ready to help",
+    "address": "Address",
+    "addressValue": "12 Nong Trai Street, Binh Thanh District, Ho Chi Minh City",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Business hours",
+    "hoursValue": "Mon – Sat: 8:00 AM – 5:30 PM",
+    "formTitle": "Send us a message",
+    "name": "Full name",
+    "messageLabel": "Message",
+    "submit": "Send message",
+    "submitting": "Sending...",
+    "successTitle": "Sent successfully!",
+    "successDesc": "We've received your message and will respond as soon as possible.",
+    "errorRequired": "Please fill in all required fields"
+  },
+  "footer": {
+    "tagline": "Clean Produce – Transparent – Sustainable",
+    "linksTitle": "Links",
+    "contactTitle": "Contact",
+    "newsletterTitle": "Newsletter",
+    "newsletterDesc": "Get new product updates and offers from HA THANH AGRI",
+    "emailPlaceholder": "Your email",
+    "subscribe": "Subscribe",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "currency": "VND",
+    "loading": "Loading...",
+    "required": "*"
+  }
+}
